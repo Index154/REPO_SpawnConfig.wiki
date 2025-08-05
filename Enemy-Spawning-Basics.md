@@ -1,0 +1,9 @@
+This page will help you understand how enemy spawning works in vanilla REPO. I recommend reading it so you can comprehend the ways SpawnConfig allows you to modify this behavior!
+
+## Quick rundown
+* Enemies always spawn in groups (though most vanilla groups only contain one enemy each)
+* Every group has a certain difficulty tier. There are three tiers in total: 1, 2 and 3
+  * Tier 1 contains weaker enemies like the Duck
+  * Tier 2 contains slightly tougher enemies like the Upscream
+  * Tier 3 contains the toughest enemies such as the Robe as well as some rare groups of multiple weaker enemies (for example 3 Upscreams)
+* The game will spawn certain amounts of enemy groups from each tier based on the current level. For example by default on level 1 there will always be one tier 1 group and one tier 3 group
