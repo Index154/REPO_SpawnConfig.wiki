@@ -1,4 +1,3 @@
-## List of valid vanilla enemy names
 - `Enemy - Head` = Headman
 - `Enemy - Robe` = Grim reaper
 - `Enemy - Hunter` = Huntsman
