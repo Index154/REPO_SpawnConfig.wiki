@@ -39,7 +39,7 @@ This page will teach you how the SpawnGroups.json config file works and how you 
       "Enemy - Robe"
     ],
     "difficulty1Weight": 0.0,
-    "difficulty2Weight": 1.0,
+    "difficulty2Weight": 0.0,
     "difficulty3Weight": 25.0,
     "thisGroupOnly": false,
     "allowDuplicates": false,
@@ -67,6 +67,7 @@ Above you can see a valid example of a SpawnGroups config. The list of groups mu
   - `difficulty1Weight`: The weight of this group to be selected when the game tries to spawn a tier 1 group
   - `difficulty2Weight`: The weight of this group to be selected when the game tries to spawn a tier 2 group
   - `difficulty3Weight`: The weight of this group to be selected when the game tries to spawn a tier 3 group
+    - > The example config above has no enemy groups with a difficulty2Weight which means that the game won't be able to fill any tier 2 spawn slots. You should avoid scenarios like this!
     - > Weights are NOT chances. Think of it like this as an example: A difficulty1Weight of 10 means that 10 balls with the name of that group are put into the tier1 bag alongside the balls from all the other groups. When it wants to spawn a tier 1 group the game then pulls a random ball out of this bag. The group which the chosen ball belongs to will be spawned. If all your enemy groups have the same weight then they are all EQUALLY likely, no matter what the number is. You can calculate the actual spawn chance of a group as `[Weight] divided by [Sum of weights of all groups for that difficulty tier]`
     - > If you want a group to be UNABLE to spawn at all then just set all of its weights to 0
     - > You can give a group weights in all three spawn tiers if you want, allowing it to spawn in any of them. There are no restrictions here
