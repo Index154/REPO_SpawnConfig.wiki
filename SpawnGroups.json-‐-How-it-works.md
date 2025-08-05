@@ -60,8 +60,9 @@ Above you can see a valid example of a SpawnGroups config. The list of groups mu
     - > In the example above the group 'Some Ducks' can only spawn on levels 1, 2, 3, 4 and 5
     - > The example group '1 Robe' can spawn on any level
   - `runsPlayed`: The group can only spawn if the host player's total sum of runs played is larger than this number
-  - `spawnObjects`: This is the list of enemies that will spawn when the group is selected for spawning. For a list of all possible spawnObject names you can check [this page](https://github.com/Index154/REPO_SpawnConfig/wiki/Vanilla-spawnObjects-(Enemy-Names)) or you can check your BepInEx console log. All enemy names are logged by the time the main menu is loaded
-    - > The names in the spawnObjects list must be exact matches! "Duck" would NOT work for example. It has to be `Enemy - Duck`! If there is an invalid enemy name in one of your groups then you'll see a corresponding error in your console
+  - `spawnObjects`: This is the list of enemies that will spawn when the group is selected for spawning. For a list of all vanilla spawnObject names you can check [this page](https://github.com/Index154/REPO_SpawnConfig/wiki/Vanilla-spawnObjects-(Enemy-Names)). The names of all enemies, including modded ones, will also be logged to the console when you start the game
+    - > The names in the spawnObjects list must be exact matches! "Duck" would NOT work for example. It has to be `Enemy - Duck`!
+    - > If a group contains an invalid enemy name then you will see a corresponding error in the log when you launch the game. A group containing an invalid enemy name will be ignored entirely by default. You can change a setting in the global config file `Index154.SpawnConfig.cfg` to make it so all invalid enemies will simply be removed from the group if you prefer. In that case the group will still be able to spawn as long as it contains at least one valid enemy
     - > You can put different kinds of enemies into the same group if you want. There are no restrictions on this
   - `difficulty1Weight`: The weight of this group to be selected when the game tries to spawn a tier 1 group
   - `difficulty2Weight`: The weight of this group to be selected when the game tries to spawn a tier 2 group
