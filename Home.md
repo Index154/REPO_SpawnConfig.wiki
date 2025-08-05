@@ -1,2 +1,2 @@
 ## Overview of wiki contents
-* [Page 1](someURL)
+* [Enemy Spawning Basics](https://github.com/Index154/REPO_SpawnConfig/wiki/Enemy-Spawning-Basics)
