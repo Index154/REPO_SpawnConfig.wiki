@@ -1,5 +1,7 @@
 This page will teach you how to use the GroupsPerLevel.json config file! Keep reading below.
 ***
+### What can you do using this file?
+- Customize how many enemy groups of each tier can spawn based on the level
 
 ### Example config
 ```json
