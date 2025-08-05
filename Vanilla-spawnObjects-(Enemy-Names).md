@@ -1,0 +1,20 @@
+## List of valid vanilla enemy names
+- `Enemy - Head` = Headman
+- `Enemy - Robe` = Grim reaper
+- `Enemy - Hunter` = Huntsman
+- `Enemy - Runner` = Reaper / Scarecrow-looking guy
+- `Enemy - Beamer` = Laser clown
+- `Enemy - Slow Walker` = Trudge
+- `Enemy - Animal` = Animal
+- `Enemy - Bowtie` = Fat guy
+- `Enemy - Floater` = Mentalist / Alien
+- `Enemy - Hidden` = Invisible man
+- `Enemy - Tumbler` = Frog chef
+- `Enemy - Upscream` = Small crawling head
+- `Enemy - Valuable Thrower` = Rugrat / Baby
+- `Enemy - Ceiling Eye` = Peeper
+- `Enemy - Duck` = Duck
+- `Enemy - Slow Mouth` = Spewer / Puke thing
+- `Enemy - Thin Man` = Shadow child
+- `Enemy - Bang` = Exploding skull
+- `Enemy - Gnome` = Gnome
