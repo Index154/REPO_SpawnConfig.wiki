@@ -1,4 +1,5 @@
 This page will teach you how to use the GroupsPerLevel.json config file! Keep reading below.
+***
 
 ### Example config
 ```json
