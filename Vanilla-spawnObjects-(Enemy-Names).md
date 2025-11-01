@@ -17,3 +17,15 @@
 - `Enemy - Thin Man` = Shadow child
 - `Enemy - Bang` = Exploding skull
 - `Enemy - Gnome` = Gnome
+
+Added in 0.3:
+- `Enemy - Elsa` = Dog
+- `Enemy - Oogly` = Green ghost
+- `Enemy - Shadow` = Loom / Scary lady
+- `Enemy - Heart Hugger` = Plant
+- `Enemy - Birthday boy` = Birthday boy
+- `Enemy - Tick` = Tick
+- `Enemy - Tricycle` = Bella
+- `Enemy - Head Grabber` = Headgrab / Goblin
+- `Enemy - Spinny` = Gambit / Lucky wheel
+- `Enemy - Bomb Thrower` = Cleanup Crew / Mutant
