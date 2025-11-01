@@ -1,4 +1,4 @@
-The file Index154.SpawnConfig.cfg allows you do adjust some simple settings to your liking:
+The file Index154.SpawnConfig.cfg allows you to adjust some simple settings to your liking:
 
 - `Prevent enemy spawning`: Default value is false. Prevents enemy spawning entirely if set to true
 - `Re-add missing groups`: Default value is false. If set to true then any groups "missing" from your SpawnGroups config will be added back into it when you launch the game. Missing groups this case are all groups loaded by the game before your custom config was used to replace them. If you want to automatically get newly added enemy groups added to your config then you can set this to true. Useful for when you install a lot of new enemy mods or when the vanilla game gets updated. But be warned that this makes it impossible to remove any groups from the config completely since they will be re-added every time. Groups are identified based on name
