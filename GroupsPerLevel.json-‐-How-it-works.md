@@ -25,11 +25,11 @@ This page will teach you how to use the GroupsPerLevel.json config file! Keep re
 ```
 
 ### Notes
-Above you can see a valid example of a GroupsPerLevel config featuring custom settings for levels 1 and 4. Each level in the file must have at least one entry in the possibleGroupCounts list. The "counts" property of each of these entries contains the number of enemy groups to spawn for the three difficulty tiers (in ascending order). For example, the entry for level 1 here has two difficulty 1 groups, zero difficulty two groups and one difficulty 3 group.
+Above you can see a valid example of a GroupsPerLevel config featuring custom settings for levels 1 and 4. Each level in the file must have at least one entry in the possibleGroupCounts list. The `"counts"` property of each of these entries contains the number of enemy groups to spawn for the three difficulty tiers (in ascending order). For example, the entry for level 1 here (`[2,0,1]`) has two difficulty 1 groups, zero difficulty two groups and one difficulty 3 group.
 
 When you enter a level the game will randomly pick one of the possibleGroupCounts that is configured for it. Entries with a higher weight are more likely to be selected.
 
-If the number of players in the lobby is smaller than the 'minPlayerCount' or larger than the 'maxPlayerCount' of an entry then that entry will not be used by the game. You can use these settings to make different config entries for different lobby sizes. In the above example config the last entry for level 4 can only be selected if there are at least 4 players in the game.
+If the number of players in the lobby is smaller than the `minPlayerCount` or larger than the `maxPlayerCount` of an entry then that entry will not be used by the game. You can use these two settings to make different config entries for different lobby sizes. In the above example config the last entry for level 4 can only be selected if there are at least 4 players in the game.
 
 More details:
 - The levels must be configured in ascending order (lowest at the top)
