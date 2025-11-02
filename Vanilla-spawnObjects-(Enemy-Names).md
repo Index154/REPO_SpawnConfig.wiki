@@ -1,31 +1,32 @@
-- `Enemy - Head` = Headman
-- `Enemy - Robe` = Grim reaper
-- `Enemy - Hunter` = Huntsman
-- `Enemy - Runner` = Reaper / Scarecrow-looking guy
-- `Enemy - Beamer` = Laser clown
-- `Enemy - Slow Walker` = Trudge
-- `Enemy - Animal` = Animal
-- `Enemy - Bowtie` = Fat guy
-- `Enemy - Floater` = Mentalist / Alien
-- `Enemy - Hidden` = Invisible man
-- `Enemy - Tumbler` = Frog chef
-- `Enemy - Upscream` = Small crawling head
-- `Enemy - Valuable Thrower` = Rugrat / Baby
-- `Enemy - Ceiling Eye` = Peeper
-- `Enemy - Duck` = Duck
-- `Enemy - Slow Mouth` = Spewer / Puke thing
-- `Enemy - Thin Man` = Shadow child
-- `Enemy - Bang` = Exploding skull
-- `Enemy - Gnome` = Gnome
-
-Added in 0.3:
-- `Enemy - Elsa` = Dog
-- `Enemy - Oogly` = Green ghost
-- `Enemy - Shadow` = Loom / Scary lady
-- `Enemy - Heart Hugger` = Plant
-- `Enemy - Birthday boy` = Birthday boy
-- `Enemy - Tick` = Tick
-- `Enemy - Tricycle` = Bella
-- `Enemy - Head Grabber` = Headgrab / Goblin
-- `Enemy - Spinny` = Gambit / Lucky wheel
-- `Enemy - Bomb Thrower` = Cleanup Crew / Mutant
+- Tier 3:
+  - `Enemy - Beamer` = Laser clown
+  - `Enemy - Bomb Thrower` = Cleanup Crew / Mutant
+  - `Enemy - Head` = Headman
+  - `Enemy - Hunter` = Huntsman
+  - `Enemy - Robe` = Grim reaper
+  - `Enemy - Runner` = Reaper / Scarecrow-looking guy
+  - `Enemy - Shadow` = Loom / Scary lady
+  - `Enemy - Slow Walker` = Trudge
+- Tier 2:
+  - `Enemy - Animal` = Animal
+  - `Enemy - Bang` = Exploding skull
+  - `Enemy - Bowtie` = Fat guy
+  - `Enemy - Floater` = Mentalist / Alien
+  - `Enemy - Head Grabber` = Headgrab / Goblin
+  - `Enemy - Heart Hugger` = Plant
+  - `Enemy - Hidden` = Invisible man
+  - `Enemy - Oogly` = Green ghost
+  - `Enemy - Spinny` = Gambit / Lucky wheel
+  - `Enemy - Tumbler` = Frog chef
+  - `Enemy - Upscream` = Small crawling head
+  - `Enemy - Valuable Thrower` = Rugrat / Baby
+- Tier 1:
+  - `Enemy - Birthday boy` = Birthday boy
+  - `Enemy - Ceiling Eye` = Peeper
+  - `Enemy - Duck` = Duck
+  - `Enemy - Elsa` = Dog
+  - `Enemy - Gnome` = Gnome
+  - `Enemy - Slow Mouth` = Spewer / Puke thing
+  - `Enemy - Thin Man` = Shadow child
+  - `Enemy - Tick` = Tick
+  - `Enemy - Tricycle` = Bella
