@@ -73,7 +73,7 @@ Above you can see a valid example of a SpawnGroups config. The list of groups mu
     - > If you want a group to be UNABLE to spawn at all then just set all of its weights to 0
     - > You can give a group weights in all three spawn tiers if you want, allowing it to spawn in any of them. There are no restrictions here
     - > The example config above has no enemy groups with a difficulty2Weight which means that the game won't be able to fill any tier 2 spawn slots. You should avoid scenarios like this!
-  - `levelWeightMultipliers`: All three spawn weights (see above) of the group will be multiplied by the number configured for whichever level you're currently in
+  - `levelWeightMultipliers`: All three spawn weights (see above) of the group will be multiplied by the number configured for whichever level you're currently in. You can use this setting to make a group more or less common depending on the level type
     - > In the example config above the group '1 Robe' effectively has the following difficulty3Weight values: 12.5 in McJannek Station ('Arctic'), 25.0 in Headman Manor, 0 in the Museum (meaning it can never spawn there!) and 50.0 in the Swiftbroom Academy ('Wizard')
   - `thisGroupOnly`: If set to true then this group will prevent any other groups from spawning on the level!
   - `allowDuplicates`: Prevents the group from spawning more than once per level if set to false
