@@ -23,6 +23,7 @@ This page will teach you how the SpawnGroups.json config file works and how you 
     "difficulty1Weight": 100.0,
     "difficulty2Weight": 0.0,
     "difficulty3Weight": 0.0,
+    "levelWeightMultipliers": {"Arctic": 1.0, "Manor": 1.0, "Museum": 1.0, "Wizard": 1.0},
     "thisGroupOnly": false,
     "allowDuplicates": true,
     "alterAmountChance": 0.75,
@@ -41,6 +42,7 @@ This page will teach you how the SpawnGroups.json config file works and how you 
     "difficulty1Weight": 0.0,
     "difficulty2Weight": 0.0,
     "difficulty3Weight": 25.0,
+    "levelWeightMultipliers": {"Arctic": 0.5, "Manor": 1.0, "Museum": 0.0, "Wizard": 2.0},
     "thisGroupOnly": false,
     "allowDuplicates": false,
     "alterAmountChance": 0.0,
@@ -71,6 +73,8 @@ Above you can see a valid example of a SpawnGroups config. The list of groups mu
     - > If you want a group to be UNABLE to spawn at all then just set all of its weights to 0
     - > You can give a group weights in all three spawn tiers if you want, allowing it to spawn in any of them. There are no restrictions here
     - > The example config above has no enemy groups with a difficulty2Weight which means that the game won't be able to fill any tier 2 spawn slots. You should avoid scenarios like this!
+  - `levelWeightMultipliers`: All three spawn weights (see above) of the group will be multiplied by the number configured for whichever level you're currently in
+    - > In the example config above the group '1 Robe' effectively has the following difficulty3Weight values: 12.5 in McJannek Station ('Arctic'), 25.0 in Headman Manor, 0 in the Museum (meaning it can never spawn there!) and 50.0 in the Swiftbroom Academy ('Wizard')
   - `thisGroupOnly`: If set to true then this group will prevent any other groups from spawning on the level!
   - `allowDuplicates`: Prevents the group from spawning more than once per level if set to false
   - `alterAmountChance`: The chance for the group to have more or less enemies in it on a given level. Must be between 0 and 1. A value of 0.5 is equivalent to a 50% chance while 1.0 is 100% for example. Set to 0 to disable. If this chance triggers then the game will pick a random number between `alterAmountMin` and `alterAmountMax` (see below). The result determines how many enemies will be added to or removed from the group for the duration of the current level. If your group has multiple types of enemies then it is random which of them you may get more or less of
