@@ -22,4 +22,4 @@ A: Any spawn groups added by other mods will appear in the `SpawnGroups-ReadOnly
 
 Q: "I want to make a group start spawning after a specific level but with no maxLevel limit. How can I do this?"
 
-A: Just set maxLevel to 999 or something
+A: If you set maxLevel to 0 then the max condition is ignored
