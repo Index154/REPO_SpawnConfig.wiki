@@ -58,7 +58,7 @@ Above you can see a valid example of a SpawnGroups config. The list of groups mu
   - `name`: The name of the group. Must be unique
   - `levelRangeCondition`: If set to true then the settings minLevel and maxLevel will be enabled
     - `minLevel`: If levelRangeCondition is true then this group can not spawn on levels lower than this number
-    - `maxLevel`: If levelRangeCondition is true then this group can not spawn on levels higher than this number
+    - `maxLevel`: If levelRangeCondition is true then this group can not spawn on levels higher than this number. A maxLevel of 0 is considered as "no maximum"
     - > In the example above the group 'Some Ducks' can only spawn on levels 1, 2, 3, 4 and 5
     - > The example group '1 Robe' can spawn on any level
   - `runsPlayed`: The group can only spawn if the host player's total sum of runs played is larger than this number
