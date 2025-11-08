@@ -1,6 +1,7 @@
-The file Index154.SpawnConfig.cfg allows you to adjust some simple settings to your liking:
+The file Index154.SpawnConfig.cfg allows you to adjust some simple settings to your liking.
 
-### General
+### Category: General
+Various basic settings.
 - `Prevent enemy spawning`: Default value is false. Prevents enemy spawning entirely if set to true. Good for testing
 - `Re-add missing groups`: Default value is false. If set to true then any groups "missing" from your SpawnGroups config will be added back into it when you launch the game. Groups loaded by the game before your custom config was used to replace them are considered missing if they do not appear in your config (exact name matching). If you want to automatically get newly added enemy groups added to your config then you can set this to true. Useful for when you install a lot of new enemy mods or when the vanilla game gets updated. But be warned that this makes it impossible to remove any groups from the config completely since they will be re-added every time
 - `Remove unused level weight multipliers`: When enabled, the mod will automatically remove all entries from the levelweightmultipliers that do not match an installed / loaded level. You should only use this if you want to clean up leftover entries from previously installed maps / levels. It's recommended to leave this setting disabled in all other situations to avoid losing parts of your config unexpectedly
@@ -8,10 +9,11 @@ The file Index154.SpawnConfig.cfg allows you to adjust some simple settings to y
 - `Ignore groups with invalid spawnObjects`: Default is true. If set to true, any group containing a single invalid spawn object will be ignored completely. If set to false, only the individual spawn object will be ignored and the group can still spawn as long as it contains at least one valid enemy
 - `Group count multiplier`: Default value is 1. The amount of enemy groups spawned each level is multiplied by this number. This will apply on top of what you configure in `GroupsPerLevel.json`. Can be useful for quick testing or if you wish for chaos
 
-### Variety+
+### Category: Variety+
+The settings in this category increase gameplay variety by making enemy groups less likely to spawn if they've spawned on a previous level. I would like to note that the base game has a system like this in place as well. In other words disabling these settings will lead to less vanilla-like enemy spawning.
 - `Enable Variety+`: Default is true. Set this to false to completely disable all the settings & systems in the Variety+ category
 - `Consecutive level count`: Default is 2. How many previous levels to take into account for applying the consecutive level weight multipliers (see below). The min multiplier applies to groups spawned on the most recent level and the max multiplier applies to the least recent (equal to this setting)
 - `Consecutive level weight multiplier min`: Default is 0.6. If an enemy group has spawned on the previous level, its weights will be multiplied by this number. This value should be lower than or equal to the max multiplier
 - `Consecutive level weight multiplier max`: Default is 0.8. An enemy group's weights will be multiplied by this number if it has spawned X levels ago with X being equal to your 'Consecutive level count' setting
-  - > If an enemy group has spawned on multiple of the previous levels (within your consecutive level count) then its weight will be reduced multiple times accordingly. For example, if an enemy group with a weight of 100 has spawned on the two previous levels then at default settings it will now have an effective weight of 48 (100 * 0.8 * 0.6)
-  - > For enemy groups spawned between X and 1 levels ago the game will apply a multiplier between your min and max corresponding to the difference. For example, if your consecutive level count is set to 4 and your multipliers are 0.5 (min) and 0.8 (max) then the multipliers would be the following: 1 level ago is 0.5 (min), 2 levels ago is 0.6, 3 levels ago is 0.7 and 4 levels ago is 0.8 (max)
+- > If an enemy group has spawned on multiple of the previous levels (within your consecutive level count) then its weight will be reduced multiple times accordingly. For example, if an enemy group with a weight of 100 has spawned on the two previous levels then at default settings it will now have an effective weight of 48 (100 * 0.8 * 0.6)
+- > For enemy groups spawned between X and 1 levels ago the game will apply a multiplier between your min and max corresponding to the difference. For example, if your consecutive level count is set to 4 and your multipliers are 0.5 (min) and 0.8 (max) then the multipliers would be the following: 1 level ago is 0.5 (min), 2 levels ago is 0.6, 3 levels ago is 0.7 and 4 levels ago is 0.8 (max). In other words: The weight multiplier changes linearly between your min and max
