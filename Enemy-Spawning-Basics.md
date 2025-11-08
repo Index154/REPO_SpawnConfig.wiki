@@ -7,5 +7,5 @@ This page will help you understand how enemy spawning works in vanilla REPO. I r
   * Tier 2 contains slightly tougher enemies like the Upscream
   * Tier 3 contains the toughest enemies such as the Robe as well as some rare groups of multiple weaker enemies (for example 3 Upscreams)
 * The game will spawn certain amounts of enemy groups from each tier based on the current level. For example by default on level 1 there will always be one tier 1 group and one tier 3 group
-* The enemy groups that will appear are only selected once at the start of the level. Even if enemies are killed, they will not be replaced by new groups! The killed enemies will simply respawn after a certain amount of time which changes depending on the circumstances
+* The enemy groups that will appear are only selected once at the start of the level. Even if enemies are killed, they will not be replaced by new groups! The killed enemies will simply respawn after a certain amount of time. For simplicity's sake this wiki and the mod will use the word "spawn" but what it really means is "being selected for spawning on the current level"
 * For more information I recommend checking the REPO wiki
